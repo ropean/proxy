@@ -19,6 +19,28 @@ by the `Host` header.
 pnpm add -D @ropean/proxy
 ```
 
+### Run from source as a global command
+
+To work on the CLI from a local clone and expose it as a global `proxy`
+command (instead of installing the published package):
+
+```sh
+pnpm install
+pnpm build
+pnpm link --global
+```
+
+`pnpm link --global` builds a global symlink pointing at this package, so the
+`bin` entry (`dist/proxy.js`) resolves as `proxy` on your `PATH` from any
+directory. After editing `src/proxy.ts`, re-run `pnpm build` to pick up the
+changes — no need to link again.
+
+To remove the global link later:
+
+```sh
+pnpm uninstall --global @ropean/proxy
+```
+
 ## Usage
 
 ```sh
