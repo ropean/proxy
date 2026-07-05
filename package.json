@@ -1,0 +1,42 @@
+{
+  "name": "@ropean/proxy",
+  "version": "0.1.0",
+  "description": "Tiny local reverse-proxy: forward several ports to one backend port, rewriting the Host header per port.",
+  "type": "module",
+  "bin": {
+    "proxy": "./dist/proxy.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "tsup src/proxy.ts --format esm --sourcemap --clean --shims --out-dir dist",
+    "prepublishOnly": "pnpm run check && pnpm run build",
+    "release": "node scripts/release.mjs"
+  },
+  "keywords": [
+    "proxy",
+    "reverse-proxy",
+    "dev-server",
+    "host-header",
+    "multi-port"
+  ],
+  "license": "MIT",
+  "author": "ropean",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ropean/proxy.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2"
+  }
+}
