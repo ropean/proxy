@@ -137,7 +137,7 @@ function startProxy(listenPort: number, targetPort: number): void {
   });
 
   server.listen(listenPort, () => {
-    console.log(`proxy :${listenPort} → :${targetPort} (Host: localhost:${listenPort})`);
+    console.log(`proxy :${listenPort} → :${targetPort} (http://localhost:${listenPort})`);
   });
 }
 

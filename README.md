@@ -54,7 +54,7 @@ on `:3320`:
 pnpm proxy 3320 3323 3324 3325
 ```
 
-Each request to `:3323` is forwarded to `:3320` with `Host: localhost:3323`
+Each request to `:3323` is forwarded to `:3320` with `http://localhost:3323`
 (and likewise for `:3324` and `:3325`), so the backend can identify which
 site the request was meant for. WebSocket upgrades (e.g. Vite HMR) are
 forwarded the same way.
