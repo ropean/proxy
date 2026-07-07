@@ -1,6 +1,6 @@
 {
   "name": "@ropean/proxy",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Tiny local reverse-proxy: forward several ports to one backend port, rewriting the Host header per port.",
   "type": "module",
   "bin": {
